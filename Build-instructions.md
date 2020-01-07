@@ -38,7 +38,7 @@ The application will be published as self-contained application and will not nee
 
    Windows x64: **dotnet publish -c Release -r win-x64 --self-contained -f netcoreapp2.2 -o bin\publish\net2.2-win-x64-release**
 
-   Linux x64: **dotnet publish -c Release -r linux-x64 --self-contained -f netcoreapp2.2 -o bin\publish\net2.2-linux-x64-release**
+   Linux x64: **dotnet publish -c Release -r linux-x64 --self-contained -f netcoreapp2.2 -o bin/publish/net2.2-linux-x64-release**
 
 [Refer to official documentation to learn more about "dotnet publish" command](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish?tabs=netcore21)
 
