@@ -3,7 +3,7 @@
 * Windows (optional): [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/en/vs/)
 
 ## Running from source code on all platforms
-1. Launch command line in PatreonDownloader.App folder
+1. Launch command line in **PatreonDownloader.App** folder
 2. Execute **dotnet run**
 
 ## Building framework-dependent executable via Visual Studio on Windows
@@ -14,7 +14,7 @@
 The resulting executable will require .NET Core Runtime to be installed on the computer in order to run.
 
 ## Building framework-dependent executable via command line on all platforms
-1. Launch command line in PatreonDownloader.App folder
+1. Launch command line in **PatreonDownloader.App** folder
 2. Execute **dotnet build -c release** (replace **-c release** with **-c debug** to build debug build)
 3. Compiled application will be placed into **PatreonDownloader.App\bin\\(Release/Debug)\netcoreapp2.2**
 4. Navigate to **PatreonDownloader.App\bin\\(Release/Debug)\netcoreapp2.2** folder and run **dotnet PatreonDownloader.App.dll**
@@ -33,7 +33,7 @@ Application will be compiled and published in **PatreonDownloader.App\bin\publis
 The application will be published as self-contained application and will not need .NET Core Runtime to function. To run the application use **PatreonDownloader.App(.exe)** executable.
 
 ## Building standalone executable via command line on all platforms
-1. Launch command line in PatreonDownloader.App folder
+1. Launch command line in **PatreonDownloader.App** folder
 2. Run the following command to build self-contained release build targeting .NET Core 2.2:
 
    Windows x64: **dotnet publish -c Release -r win-x64 --self-contained -f netcoreapp2.2 -o bin\publish\net2.2-win-x64-release**
