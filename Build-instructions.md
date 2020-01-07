@@ -1,6 +1,6 @@
 ## Prerequisites
 * All platforms: [.NET Core SDK 2.2](https://dotnet.microsoft.com/download/dotnet-core/2.2)
-* Windows (optional): [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/ru/vs/)
+* Windows (optional): [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/en/vs/)
 
 ## Running from source code on all platforms
 1. Launch command line in PatreonDownloader.App folder
