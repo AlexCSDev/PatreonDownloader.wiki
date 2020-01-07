@@ -14,8 +14,8 @@
 ## Building framework-dependent executable via command line on all platforms
 1. Launch command line in PatreonDownloader.App folder
 2. Execute **dotnet build -c release** (replace **-c release** with **-c debug** to build debug build)
-3. Compiled application will be placed into **PatreonDownloader.App\bin\(Release/Debug)\netcoreapp2.2**
-4. Navigate to **PatreonDownloader.App\bin\(Release/Debug)\netcoreapp2.2** folder and run **dotnet PatreonDownloader.App.dll**
+3. Compiled application will be placed into **PatreonDownloader.App\bin\\(Release/Debug)\netcoreapp2.2**
+4. Navigate to **PatreonDownloader.App\bin\\(Release/Debug)\netcoreapp2.2** folder and run **dotnet PatreonDownloader.App.dll**
 
 [Refer to official documentation to learn more about "dotnet build" command](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-build?tabs=netcore21)
 
