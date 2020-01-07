@@ -9,7 +9,7 @@
 ## Building framework-dependent executable via Visual Studio on Windows
 1. Open **PatreonDownloader.sln** solution
 2. Select desired build configuration in build toolbar and build solution by pressing Build -> Build Solution
-3. Refer to steps 3-4 of **Building via command line** for further instructions.
+3. Refer to steps 3-4 of **Building framework-dependent executable via command line on all platforms** for further instructions.
 
 ## Building framework-dependent executable via command line on all platforms
 1. Launch command line in PatreonDownloader.App folder
